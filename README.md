@@ -26,7 +26,6 @@
 | [MoneyManager](https://codersahel.github.io/MoneyManager/) | Expense tracker API. Try every endpoint in the browser | Spring Boot | [Code](https://github.com/CoderSahel/MoneyManager) |
 | [task-app-backend](https://codersahel.github.io/task-app-backend/) | To-do API with offline sync, with a live console | Node.js, PostgreSQL | [Code](https://github.com/CoderSahel/task-app-backend) |
 | [Task-app](https://codersahel.github.io/Task-app/) | To-do app that keeps working offline | Flutter | [Code](https://github.com/CoderSahel/Task-app) |
-| [bon](https://codersahel.github.io/bon/) | Rewards screen | Flutter | [Code](https://github.com/CoderSahel/bon) |
 | [Intrusion-Detection](https://codersahel.github.io/Intrusion-Detection/) | Finds people in photos, video or a webcam | YOLOv8, Flask | [Code](https://github.com/CoderSahel/Intrusion-Detection) |
 | [yolov4-object-detection](https://codersahel.github.io/yolov4-object-detection/) | Marks potholes on roads | YOLOv4-tiny, OpenCV | [Code](https://github.com/CoderSahel/yolov4-object-detection) |
 | [Skeletal-based-action-Recognition](https://codersahel.github.io/Skeletal-based-action-Recognition/) | Tells running from walking by how the joints move | YOLO pose, LSTM | [Code](https://github.com/CoderSahel/Skeletal-based-action-Recognition) |
