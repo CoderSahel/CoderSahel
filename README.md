@@ -27,13 +27,11 @@
 | [task-app-backend](https://codersahel.github.io/task-app-backend/) | To-do API with offline sync, with a live console | Node.js, PostgreSQL | [Code](https://github.com/CoderSahel/task-app-backend) |
 | [Task-app](https://codersahel.github.io/Task-app/) | To-do app that keeps working offline | Flutter | [Code](https://github.com/CoderSahel/Task-app) |
 | [Intrusion-Detection](https://codersahel.github.io/Intrusion-Detection/) | Finds people in photos, video or a webcam | YOLOv8, Flask | [Code](https://github.com/CoderSahel/Intrusion-Detection) |
-| [yolov4-object-detection](https://codersahel.github.io/yolov4-object-detection/) | Marks potholes on roads | YOLOv4-tiny, OpenCV | [Code](https://github.com/CoderSahel/yolov4-object-detection) |
-| [Skeletal-based-action-Recognition](https://codersahel.github.io/Skeletal-based-action-Recognition/) | Tells running from walking by how the joints move | YOLO pose, LSTM | [Code](https://github.com/CoderSahel/Skeletal-based-action-Recognition) |
 | [AI-Enabled-Choreography](https://codersahel.github.io/AI-Enabled-Choreography/) | A neural network that makes short dances | PyTorch | [Code](https://github.com/CoderSahel/AI-Enabled-Choreography) |
+| [Skeletal-based-action-Recognition](https://codersahel.github.io/Skeletal-based-action-Recognition/) | Tells running from walking by how the joints move | YOLO pose, LSTM | [Code](https://github.com/CoderSahel/Skeletal-based-action-Recognition) |
+| [yolov4-object-detection](https://codersahel.github.io/yolov4-object-detection/) | Marks potholes on roads | YOLOv4-tiny, OpenCV | [Code](https://github.com/CoderSahel/yolov4-object-detection) |
 | [Drone-Detection-System](https://codersahel.github.io/Drone-Detection-System/) | 20,000 pictures of drones, birds, planes and helicopters | Dataset, Python | [Code](https://github.com/CoderSahel/Drone-Detection-System) |
 | [Paillier_cryptosystem](https://codersahel.github.io/Paillier_cryptosystem/) | Adds numbers while they stay encrypted | Java, Python, C | [Code](https://github.com/CoderSahel/Paillier_cryptosystem) |
-| [Tic-Tac-Toe](https://codersahel.github.io/Tic-Tac-Toe/) | Two-player game | JavaScript | [Code](https://github.com/CoderSahel/Tic-Tac-Toe) |
-| [Amazon-Clone](https://codersahel.github.io/Amazon-Clone/) | Practice shop front | HTML, CSS, JavaScript | [Code](https://github.com/CoderSahel/Amazon-Clone) |
 
 <br/>  
 
